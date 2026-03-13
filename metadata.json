@@ -1,0 +1,5 @@
+{
+  "name": "PriceWatch",
+  "description": "Monitor product availability and price changes on any website.",
+  "requestFramePermissions": []
+}
